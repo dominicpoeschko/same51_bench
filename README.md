@@ -214,3 +214,7 @@ A CRC-16 `MISMATCH` (CRC-32 ok) in `CRC|SIZES` / `CRC|CALC` means the engine tak
 `dmacComputes` must leave CRC-16 to the software, and smart_hive's CAN CRC was never CRC-16/IBM-3740. A CRC-32
 `CRC|SIZES` mismatch with `CRC|CALC|crc32` ok means the running register does not read as 22.8.4 says (`finish()` must
 end the generation instead). `busy reads` below 4096 contradicts 22.8.5 and `CRC|BUSY` says how.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
